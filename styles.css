@@ -499,3 +499,9 @@ button,input,textarea,select{font:inherit}
     z-index: 1;
   }
 }
+
+
+/* AXE LOGO IN HEADER AND FOOTER */
+.brand-logo{display:block;width:auto;height:38px;max-width:112px;object-fit:contain;border-radius:0;}
+.footer .brand-logo{height:32px;max-width:100px;}
+@media(max-width:760px){.brand-logo{height:34px;max-width:96px}.footer .brand-logo{height:30px}}
