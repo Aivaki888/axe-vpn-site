@@ -1013,3 +1013,98 @@ summary span{border-radius:50%!important}
   .stats.section{border-radius:10px!important}
   .feature-card,.plan-card{border-radius:12px!important}
 }
+
+
+/* AXE VPN — EXTRA GLASS LAYER */
+:root{
+  --glass-border:rgba(222,248,225,.27);
+  --glass-shine:rgba(255,255,255,.19);
+}
+body{
+  background:
+    radial-gradient(ellipse at 12% 18%,rgba(117,190,126,.19),transparent 34%),
+    radial-gradient(ellipse at 88% 40%,rgba(71,143,84,.17),transparent 38%),
+    radial-gradient(ellipse at 48% 95%,rgba(119,177,124,.12),transparent 42%),
+    linear-gradient(145deg,#050b06 0%,#0d1d11 48%,#050b06 100%)!important;
+  background-attachment:fixed!important;
+}
+.header{
+  background:linear-gradient(130deg,rgba(218,245,220,.13),rgba(145,193,151,.035) 55%,rgba(255,255,255,.075))!important;
+  border:1px solid var(--glass-border)!important;
+  box-shadow:0 18px 55px rgba(0,0,0,.28),inset 0 1px 0 var(--glass-shine),inset 0 -1px 0 rgba(255,255,255,.06)!important;
+  backdrop-filter:blur(38px) saturate(185%)!important;
+  -webkit-backdrop-filter:blur(38px) saturate(185%)!important;
+}
+.feature-card,.plan-card,.step,.setup-section,.bottom-cta,.float-card{
+  background:linear-gradient(145deg,rgba(224,248,226,.145),rgba(150,198,156,.065) 48%,rgba(255,255,255,.035))!important;
+  border:1px solid rgba(224,248,226,.25)!important;
+  box-shadow:0 22px 58px rgba(0,0,0,.27),inset 0 1px 0 rgba(255,255,255,.23),inset 0 -1px 0 rgba(255,255,255,.075)!important;
+  backdrop-filter:blur(34px) saturate(180%)!important;
+  -webkit-backdrop-filter:blur(34px) saturate(180%)!important;
+}
+.feature-card:after,.plan-card:after,.step:after,.setup-section:after,.bottom-cta:after,.float-card:after{
+  content:"";position:absolute;inset:1px;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(118deg,rgba(255,255,255,.13),transparent 27%,transparent 68%,rgba(204,244,208,.075));
+}
+.feature-card:hover,.plan-card:hover{
+  background:linear-gradient(145deg,rgba(230,250,231,.19),rgba(155,205,161,.085) 55%,rgba(255,255,255,.055))!important;
+  border-color:rgba(233,255,235,.38)!important;
+  box-shadow:0 26px 65px rgba(0,0,0,.31),inset 0 1px 0 rgba(255,255,255,.27)!important;
+}
+.plan-featured{
+  background:linear-gradient(145deg,rgba(184,232,189,.22),rgba(105,166,115,.10) 55%,rgba(255,255,255,.06))!important;
+  border-color:rgba(222,250,224,.43)!important;
+}
+.stats.section{
+  background:linear-gradient(110deg,rgba(215,244,218,.075),rgba(255,255,255,.025),rgba(215,244,218,.075))!important;
+  border:1px solid rgba(220,247,222,.18)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.13),0 16px 42px rgba(0,0,0,.16)!important;
+  backdrop-filter:blur(26px) saturate(160%)!important;
+  -webkit-backdrop-filter:blur(26px) saturate(160%)!important;
+}
+.button{
+  background:linear-gradient(135deg,rgba(220,248,222,.25),rgba(126,190,135,.13))!important;
+  border:1px solid rgba(230,255,232,.39)!important;
+  color:#f0fff1!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 12px 30px rgba(0,0,0,.19)!important;
+  backdrop-filter:blur(24px) saturate(180%)!important;
+  -webkit-backdrop-filter:blur(24px) saturate(180%)!important;
+}
+.button:hover{background:linear-gradient(135deg,rgba(231,255,233,.34),rgba(140,207,149,.21))!important}
+.brand-mark,.feature-icon{
+  background:linear-gradient(145deg,rgba(224,250,226,.22),rgba(126,190,135,.10))!important;
+  border:1px solid rgba(229,251,230,.29)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 8px 22px rgba(0,0,0,.14)!important;
+  backdrop-filter:blur(24px)!important;-webkit-backdrop-filter:blur(24px)!important;
+}
+.faq-list{
+  border:1px solid rgba(222,248,225,.2)!important;
+  border-radius:16px!important;overflow:hidden;
+  background:rgba(211,240,214,.045)!important;
+  box-shadow:0 18px 48px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.11)!important;
+  backdrop-filter:blur(28px) saturate(165%)!important;
+  -webkit-backdrop-filter:blur(28px) saturate(165%)!important;
+}
+.faq-list details{padding:21px 20px!important;background:rgba(216,243,218,.025)!important}
+.faq-list details[open]{background:rgba(216,243,218,.085)!important}
+.faq-list details+details{border-top:1px solid rgba(222,248,225,.13)!important}
+.hero-image img{filter:drop-shadow(0 28px 45px rgba(139,203,145,.2))!important}
+.hero-image{filter:drop-shadow(0 0 38px rgba(143,205,149,.10))}
+.menu-toggle{border:1px solid rgba(222,248,225,.2)!important;background:rgba(211,240,214,.07)!important;backdrop-filter:blur(20px)!important}
+@media(max-width:760px){
+ .header{background:rgba(14,32,18,.68)!important}
+ .nav{
+  background:rgba(12,29,16,.88)!important;
+  border:1px solid rgba(222,248,225,.2)!important;
+  border-top:0!important;
+  box-shadow:0 24px 48px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.13)!important;
+  backdrop-filter:blur(34px) saturate(180%)!important;
+  -webkit-backdrop-filter:blur(34px) saturate(180%)!important;
+ }
+ .stats.section{background:rgba(211,240,214,.055)!important}
+ .setup-section{padding:30px 20px!important}
+ .faq-list details{padding:18px 15px!important}
+}
+@supports not ((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){
+ .header,.feature-card,.plan-card,.step,.setup-section,.bottom-cta,.float-card,.stats.section,.faq-list,.button{background-color:#14251a!important}
+}
