@@ -315,3 +315,14 @@ body{
 @media(max-width:760px){
   .hero{grid-template-columns:minmax(0,1fr)}
 }
+
+
+/* UPLOADED FEATURE ICONS */
+.feature-icon img{
+  display:block;
+  width:24px;
+  height:24px;
+  object-fit:contain;
+  filter:brightness(0) invert(1);
+  opacity:.88;
+}
