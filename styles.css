@@ -353,3 +353,63 @@ button,input,textarea,select{font:inherit}
     width:min(72vw,280px);
   }
 }
+
+
+/* HERO FLEX LAYOUT — COMPACT AND RESPONSIVE */
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:clamp(24px,5vw,64px);
+}
+.hero-copy{
+  flex:1 1 0;
+  min-width:0;
+  max-width:680px;
+  margin:0;
+}
+.hero-image{
+  flex:0 1 300px;
+  width: min(30%, 300px);
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.hero-image img{
+  display:block;
+  width:100%;
+  max-width:260px;
+  max-height:300px;
+  height:auto;
+  object-fit:contain;
+}
+@media(max-width:760px){
+  .hero{
+    flex-direction:column;
+    justify-content:center;
+    gap:22px;
+    text-align:center;
+  }
+  .hero-copy{
+    width:100%;
+    max-width:100%;
+    align-items:center;
+  }
+  .hero-image{
+    flex:0 1 auto;
+    width:100%;
+    max-width:210px;
+    margin:0 auto;
+  }
+  .hero-image img{
+    width:100%;
+    max-width:190px;
+    max-height:210px;
+  }
+}
+@media(min-width:761px) and (max-width:980px){
+  .hero{gap:28px}
+  .hero-image{flex-basis:240px;width:30%}
+  .hero-image img{max-width:220px}
+}
