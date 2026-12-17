@@ -237,3 +237,29 @@ body{
 .button:hover{background:rgba(150,190,154,.2)}
 .stats,.bottom-cta,.faq-list,details,.footer{border-color:rgba(214,231,215,.1)}
 @media(max-width:760px){.nav{background:rgba(4,8,5,.94)}}
+
+
+/* CLEAN HERO — REMOVE THE LARGE FRAME / GREEN PANEL */
+.hero,
+.hero.section,
+.hero-copy{
+ background:transparent!important;
+ border:0!important;
+ outline:0!important;
+ box-shadow:none!important;
+}
+.hero:before,.hero:after,.hero-copy:before,.hero-copy:after{display:none!important;content:none!important}
+.hero-visual{border:0!important;outline:0!important;box-shadow:none!important}
+.ambient{display:none!important}
+body{
+ background:#050705!important;
+ background-image:radial-gradient(ellipse at 78% 24%,rgba(24,52,29,.12),transparent 40%)!important;
+}
+.header{
+ border-top:0!important;
+ border-left:0!important;
+ border-right:0!important;
+ border-bottom:1px solid rgba(220,247,222,.07)!important;
+ box-shadow:none!important;
+}
+.stats{border-top:0!important}
