@@ -473,3 +473,29 @@ button,input,textarea,select{font:inherit}
     padding:0 !important;
   }
 }
+
+
+/* WORLD MAP BEHIND THE POWER BUTTON */
+@media (min-width: 1025px) and (pointer: fine) {
+  .hero.section .hero-image {
+    position: relative;
+    isolation: isolate;
+  }
+  .hero.section .hero-image::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 50%;
+    top: 50%;
+    width: min(390px, 42vw);
+    aspect-ratio: 1.9 / 1;
+    transform: translate(-50%, -50%);
+    background: url("assets/map.png") center / contain no-repeat;
+    opacity: .30;
+    pointer-events: none;
+  }
+  .hero.section .hero-image img {
+    position: relative;
+    z-index: 1;
+  }
+}
