@@ -264,20 +264,3 @@ body{
 }
 .stats{border-top:0!important}
 
-
-/* AXE NEON GREEN */
-:root{--cyan:#39ff63;--blue:#16d94b}
-body{background:#030604!important;background-image:radial-gradient(ellipse at 75% 15%,rgba(30,255,82,.10),transparent 40%),linear-gradient(180deg,#020402,#050a05 60%,#020402)!important}
-.eyebrow,.pulse,.status-dot,.note-icon,.mini-icon,.shield-check,.popular,summary span,.step>span{color:#39ff63}
-.pulse,.status-dot{background:#39ff63;box-shadow:0 0 15px rgba(57,255,99,.85)}
-.gradient-text{background:linear-gradient(100deg,#baffc6,#39ff63 55%,#13d94b);-webkit-background-clip:text;background-clip:text;color:transparent}
-.brand-mark,.feature-icon{color:#baffc6;border-color:rgba(57,255,99,.3);background:rgba(57,255,99,.12)}
-.button{border-color:rgba(57,255,99,.38);background:linear-gradient(135deg,rgba(57,255,99,.24),rgba(17,180,61,.12));color:#eaffed}
-.button:hover{background:linear-gradient(135deg,rgba(57,255,99,.34),rgba(17,180,61,.2));border-color:rgba(57,255,99,.6)}
-.plan-featured{border-color:rgba(57,255,99,.4)}
-.feature-card:hover,.plan-card:hover{border-color:rgba(57,255,99,.32)}
-/* CUSTOM ICONS: paths are configured in config.js */
-[data-icon]{display:inline-grid;place-items:center}
-[data-icon] .user-icon-image{display:block;width:100%;height:100%;object-fit:contain}
-.feature-icon[data-icon] .user-icon-image{width:26px;height:26px}
-.brand-mark[data-icon] .user-icon-image{width:24px;height:24px}
