@@ -413,3 +413,40 @@ button,input,textarea,select{font:inherit}
   .hero-image{flex-basis:240px;width:30%}
   .hero-image img{max-width:220px}
 }
+
+
+/* HERO FINAL POSITION — IMAGE RIGHT, SMALLER */
+@media (min-width: 761px){
+  .hero.section{
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:clamp(32px,6vw,88px)!important;
+  }
+  .hero.section .hero-copy{
+    flex:1 1 0!important;
+    width:auto!important;
+    max-width:700px!important;
+    margin:0!important;
+  }
+  .hero.section .hero-image{
+    flex:0 0 220px!important;
+    width:220px!important;
+    max-width:220px!important;
+    margin:0 18px 0 auto!important;
+    justify-content:flex-end!important;
+  }
+  .hero.section .hero-image img{
+    width:100%!important;
+    max-width:190px!important;
+    max-height:220px!important;
+    height:auto!important;
+  }
+}
+@media (max-width:760px){
+  .hero.section .hero-image img{
+    width:min(58vw,180px)!important;
+    max-width:180px!important;
+  }
+}
