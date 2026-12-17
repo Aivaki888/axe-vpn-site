@@ -196,3 +196,44 @@ body{
  .hero-actions{gap:16px}
  .stats strong{font-size:14px}
 }
+
+
+/* DARKER BLACK + CLEAN HERO COPY */
+:root{
+ --bg:#030604;
+ --panel:rgba(9,15,10,.58);
+ --panel2:rgba(13,22,14,.62);
+ --text:#f5f7f4;
+ --muted:#a3aaa3;
+}
+body{
+ background:
+  radial-gradient(ellipse at 78% 12%,rgba(28,66,36,.12),transparent 38%),
+  linear-gradient(180deg,#030504 0%,#070b07 52%,#030504 100%);
+ background-attachment:fixed;
+}
+.hero:before{display:none!important;background:none!important}
+.hero-copy{background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.hero h1{background:none!important;text-shadow:none}
+.hero-lead{color:#aeb6ae}
+.gradient-text{
+ background:linear-gradient(100deg,#dce8dc,#8eb994 62%,#c4d5c4);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.feature-card,.plan-card,.step,.float-card,.setup-section{
+ background:linear-gradient(145deg,rgba(24,31,25,.72),rgba(7,11,8,.78));
+ border-color:rgba(214,231,215,.12);
+ box-shadow:0 18px 48px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.075);
+}
+.header{
+ background:rgba(5,9,6,.72);
+ border-color:rgba(214,231,215,.12);
+}
+.button{
+ background:rgba(150,190,154,.12);
+ border-color:rgba(210,235,212,.2);
+ color:#e8f0e8;
+}
+.button:hover{background:rgba(150,190,154,.2)}
+.stats,.bottom-cta,.faq-list,details,.footer{border-color:rgba(214,231,215,.1)}
+@media(max-width:760px){.nav{background:rgba(4,8,5,.94)}}
