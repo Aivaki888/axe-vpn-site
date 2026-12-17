@@ -450,3 +450,9 @@ button,input,textarea,select{font:inherit}
     max-width:180px!important;
   }
 }
+
+
+/* HIDE HERO POWER IMAGE ON MOBILE */
+@media (max-width:760px){
+  .hero.section .hero-image{display:none!important}
+}
