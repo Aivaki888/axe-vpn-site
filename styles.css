@@ -327,3 +327,5 @@ body{
   opacity:1;
 }
 
+
+button,input,textarea,select{font:inherit}
