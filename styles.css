@@ -301,3 +301,17 @@ body{
     bottom:8px;
   }
 }
+
+
+/* HERO WITHOUT THE DECORATIVE SHIELD */
+.hero{
+  grid-template-columns:minmax(0,1fr);
+}
+.hero-copy{
+  width:100%;
+  max-width:760px;
+  margin-inline:auto;
+}
+@media(max-width:760px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+}
