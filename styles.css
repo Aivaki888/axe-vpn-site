@@ -456,3 +456,20 @@ button,input,textarea,select{font:inherit}
 @media (max-width:760px){
   .hero.section .hero-image{display:none!important}
 }
+
+
+/* MOBILE/TABLET: REMOVE HERO IMAGE COMPLETELY */
+@media screen and (max-width: 1024px), screen and (pointer: coarse) {
+  section.hero#home > .hero-image,
+  section.hero#home .hero-image,
+  section.hero#home .hero-image img {
+    display:none !important;
+    visibility:hidden !important;
+    width:0 !important;
+    height:0 !important;
+    max-width:0 !important;
+    max-height:0 !important;
+    margin:0 !important;
+    padding:0 !important;
+  }
+}
