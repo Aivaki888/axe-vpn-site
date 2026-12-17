@@ -986,3 +986,30 @@ summary span{border:0!important;border-radius:0!important;color:#c1cfb7!importan
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+
+/* RESTORE SOFT, CONSISTENT CORNERS */
+:root{--radius:16px}
+.header{border-radius:0 0 14px 14px!important}
+.button{border-radius:8px!important}
+.feature-card,.plan-card{border-radius:14px!important}
+.feature-icon{border-radius:10px!important}
+.step{border-radius:10px!important}
+.step:first-child{border-top:1px solid var(--line)!important}
+.setup-section{
+  border:1px solid var(--line)!important;
+  border-radius:18px!important;
+}
+.bottom-cta{border-radius:16px!important}
+.stats.section{border-radius:12px!important}
+.faq-list{border-radius:10px!important;overflow:hidden}
+details{border-radius:8px!important}
+summary span{border-radius:50%!important}
+.menu-toggle{border-radius:8px!important}
+@media(max-width:760px){
+  .header{border-radius:0 0 12px 12px!important}
+  .setup-section{border-radius:16px!important}
+  .bottom-cta{border-radius:14px!important}
+  .stats.section{border-radius:10px!important}
+  .feature-card,.plan-card{border-radius:12px!important}
+}
