@@ -329,3 +329,27 @@ body{
 
 
 button,input,textarea,select{font:inherit}
+
+ 
+/* HERO POWER BUTTON IMAGE */
+.hero-image{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:0;
+}
+.hero-image img{
+  display:block;
+  width:min(100%,360px);
+  height:auto;
+  object-fit:contain;
+}
+@media(max-width:760px){
+  .hero-image{
+    width:100%;
+    margin:24px auto 0;
+  }
+  .hero-image img{
+    width:min(72vw,280px);
+  }
+}
