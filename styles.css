@@ -317,12 +317,12 @@ body{
 }
 
 
-/* UPLOADED FEATURE ICONS */
+/* UPLOADED FEATURE ICONS — PURE WHITE */
 .feature-icon img{
   display:block;
   width:24px;
   height:24px;
   object-fit:contain;
-  filter:brightness(0) invert(1);
-  opacity:.88;
+  filter:brightness(0) invert(1) !important;
+  opacity:1;
 }
