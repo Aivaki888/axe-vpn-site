@@ -268,3 +268,36 @@ body{
 
 /* BRAND VPN TEXT — GREEN */
 .brand-muted{color:#8de0a0}
+
+
+/* MOBILE HERO VISUAL — PREVENT FLOATING CARDS FROM OVERLAPPING */
+@media(max-width:760px){
+  .hero-visual{
+    height:480px;
+    min-height:480px;
+    display:block;
+    margin-top:28px;
+  }
+  .shield{
+    position:absolute;
+    top:0;
+    left:50%;
+    transform:translateX(-50%);
+  }
+  .float-card{
+    left:50%;
+    right:auto;
+    width:max-content;
+    min-width:205px;
+    justify-content:flex-start;
+    transform:translateX(-50%);
+  }
+  .float-top{
+    top:auto;
+    bottom:82px;
+  }
+  .float-bottom{
+    top:auto;
+    bottom:8px;
+  }
+}
