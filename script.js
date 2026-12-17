@@ -12,6 +12,19 @@
     if (!botName) link.title = "Укажите username бота в файле config.js";
   });
 
+  // Custom icons: add image paths in config.js under AXE_CONFIG.icons.
+  const icons = config.icons || {};
+  document.querySelectorAll("[data-icon]").forEach(node => {
+    const path = icons[node.dataset.icon];
+    if (!path) return;
+    const img = document.createElement("img");
+    img.className = "user-icon-image";
+    img.src = path;
+    img.alt = "";
+    img.setAttribute("aria-hidden", "true");
+    node.replaceChildren(img);
+  });
+
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 
